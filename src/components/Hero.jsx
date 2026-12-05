@@ -407,11 +407,11 @@ export default function Hero({ ready }) {
         </p>
         <a className="sb" href="#contact">
           <i>→</i>
-          <span>Regístrate gratis</span>
+          <span>Sol Solecito</span>
         </a>
         <a className="sb g" href="#process">
           <i>→</i>
-          <span>Ver agenda</span>
+          <span>Aprendizaje</span>
         </a>
       </div>
 
